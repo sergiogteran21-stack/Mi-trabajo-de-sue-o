@@ -1,0 +1,166 @@
+/* ==========================================================================
+   1. ESTILOS GENERALES (Background, Color, Margin)
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f4f8; /* Fondo gris azulado muy limpio */
+    color: #2d3748;            /* Texto gris oscuro para que no canse la vista */
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================================================
+   2. ENCABEZADO PRINCIPAL (Background, Color, Padding)
+   ========================================================================== */
+.encabezado {
+    background: linear-gradient(135deg, #1a365d, #2a4365); /* Degradado azul oscuro profundo */
+    color: #ffffff;                                        /* Letras blancas */
+    text-align: center;
+    padding: 50px 20px;                                    /* Espaciado interno elegante */
+    margin-bottom: 25px;
+    border-bottom: 5px solid #dd6b20;                      /* Línea naranja deportiva abajo */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   3. TARJETAS DE CONTENIDO: PÁRRAFO, RAZONES Y PASOS (Width, Margin, Padding)
+   ========================================================================== */
+.parrafo, .razones, .pasos {
+    max-width: 1500px;          /* Ancho máximo ideal para lectura */
+    width: 90%;                /* Se adapta a celulares automáticamente */
+    margin: 0 auto 35px auto;  /* Centra las cajas y las separa hacia abajo */
+    padding: 30px 35px;        /* Acolchado interno */
+    background-color: #ffffff; /* Fondo blanco para resaltar del fondo */
+    border-radius: 12px;       /* Esquinas redondeadas modernas */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra suave de fondo */
+    box-sizing: border-box;
+}
+
+/* Estilos de texto internos */
+.parrafo p {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.parrafo p:last-child {
+    margin-bottom: 0;
+}
+
+/* Etiqueta SPAN para resaltar (Color) */
+.resaltado {
+    color: #dd6b20;            /* Naranja motivacional/deportivo */
+    font-weight: 700;
+    background-color: #fffaf0; /* Fondo naranja casi imperceptible para dar contraste */
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* Subtítulos de las secciones (Color) */
+.razones h3, .pasos h3 {
+    color: #1a365d;            /* Azul del encabezado para mantener armonía */
+    font-size: 1.55rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-left: 4px solid #dd6b20; /* Detalle naranja a la izquierda del título */
+    padding-left: 12px;
+}
+
+/* Lista de razones */
+.razones ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.razones li {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.razones li:last-child {
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   4. DISEÑO DE LA IMAGEN (Width, Height, Margin)
+   ========================================================================== */
+.imagen {
+    text-align: center;        /* Centra la imagen por completo */
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+
+.imagen img {
+    width: 90%;                /* Ancho responsivo */
+    max-width: 1500px;          /* Mismo ancho de las tarjetas para simetría */
+    height: auto;              /* Mantiene la proporción sin deformarse */
+    border-radius: 12px;       /* Combina con las esquinas de las tarjetas */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra más marcada para la foto */
+}
+
+/* ==========================================================================
+   5. DISEÑO DE LA TABLA CON TODOS LOS BORDES (Width, Padding, Background)
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Mantiene las líneas unidas como una sola cuadrícula */
+    margin-top: 10px;
+    border: 2px solid #2a4365;  /* Borde exterior grueso con el azul del encabezado */
+}
+
+td {
+    padding: 15px;
+    border: 1px solid #cbd5e0; /* Aplica bordes delgados en los 4 lados de cada celda */
+    font-size: 1.15rem;        
+    line-height: 1.6;
+    vertical-align: top;
+}
+
+/* Columna de las Fases para que resalte */
+.fase-celda {
+    color: #dd6b20;
+    white-space: nowrap;       
+    padding-right: 25px;
+    background-color: #f7fafc; /* Fondo sutil para la columna de las fases */
+    font-weight: bold;
+}
+
+/* Filas intercaladas para las descripciones */
+tr:nth-child(even) td:not(.fase-celda) {
+    background-color: #f7fafc;
+}
+
+/* ==========================================================================
+   6. SECCIÓN DEL REPRODUCTOR DE AUDIO (Width, Margin, Padding, Background)
+   ========================================================================== */
+.reproductor-audio {
+    max-width: 900px;          /* Mismo ancho que tus párrafos y tablas */
+    width: 90%;
+    margin: 0 auto 20px auto;  /* Centrado y pegadito a la información de abajo */
+    padding: 20px;
+    background-color: #ffffff; /* Fondo blanco */
+    border-radius: 12px;       /* Esquinas redondeadas */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra suave */
+    text-align: center;        /* Centra el reproductor play/pause */
+    box-sizing: border-box;
+    border-left: 4px solid #dd6b20; /* Detalle naranja a la izquierda */
+}
+
+.reproductor-audio p {
+    margin: 0 0 12px 0;
+    font-size: 1.15rem;        /* Letra grande y legible */
+    font-weight: bold;
+    color: #1a365d;            /* Azul principal */
+}
+
+.reproductor-audio audio {
+    width: 100%;
+    max-width: 450px;          /* Tamaño ideal para que el control no se estire feo */
+}
